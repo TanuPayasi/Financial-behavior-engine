@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+data/raw/
+data/financial_behavior.db
+.env
